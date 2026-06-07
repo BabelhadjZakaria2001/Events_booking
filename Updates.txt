@@ -1,0 +1,4 @@
+0.0.0 The Start of the project
+
+- Init Flutter project for frontend Language Dart
+- Init NestJs project for backend Language Typescript
