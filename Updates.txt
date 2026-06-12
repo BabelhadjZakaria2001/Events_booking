@@ -2,3 +2,8 @@
 
 - Init Flutter project for frontend Language Dart
 - Init NestJs project for backend Language Typescript
+
+
+0.0.1 Chef Pages
+- Made routing with GoRouter
+- Starting With Chef Pages
